@@ -1,0 +1,22 @@
+name = "ritz_v09"
+defaultTargets = ["RitzV09"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.32.1"
+
+[[lean_lib]]
+name = "Ritz71"
+
+[[lean_lib]]
+name = "RitzMain"
+
+[[lean_lib]]
+name = "RitzPk"
+
+[[lean_lib]]
+name = "V09Audit"
+
+[[lean_lib]]
+name = "RitzV09"
